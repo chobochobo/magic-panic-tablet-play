@@ -1,0 +1,14 @@
+# When served at the hostname root, these instructions apply to cooperative crawlers.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: *
+Disallow: /api/
+Disallow: /teachers/
+Disallow: /magic-panic-tablet-play/teachers/
