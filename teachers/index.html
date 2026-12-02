@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#2e254b">
+  <title>先生のレビュー室｜MAGIC PANIC TABLET</title>
+  <link rel="icon" href="../icon.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="../assets/index-DhTIfaiS.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/modulepreload-polyfill-CSRv37U6.js">
+  <link rel="modulepreload" crossorigin href="../assets/learning-DVZikM0A.js">
+  <link rel="modulepreload" crossorigin href="../assets/educator-client-B4v0JmBK.js">
+  <link rel="modulepreload" crossorigin href="../assets/ui-DlwSU4BW.js">
+  <link rel="stylesheet" crossorigin href="../assets/index-CPmQCkhf.css">
+</head>
+<body>
+  <header class="mast"><div><img src="../icon.svg" width="34" height="34" alt=""><strong lang="en">MAGIC PANIC TABLET</strong></div><span>教育監修</span></header>
+  <main>
+    <div class="intro"><div><h1>先生のレビュー室</h1><p>試遊中の気づきや教材の修正案を、開発者に届けられます。</p></div>
+      <a id="play" class="primary" href="../?teacher=1" hidden>先生モードで試遊する&nbsp; →</a>
+    </div>
+    <section id="access" class="card">
+      <h2>招待コードで入室</h2>
+      <p>開発者から届いた招待リンクを開くか、招待コードを入力してください。</p>
+      <form id="sign-in"><label for="invite">招待コードまたは招待リンク</label><div class="inline"><input id="invite" type="password" required autocomplete="off" autocapitalize="none" spellcheck="false"><button class="primary">入室する</button></div></form>
+    </section>
+    <p id="notice" role="status" aria-live="polite"></p>
+    <section id="materials" hidden>
+      <div class="section-heading"><h2>教材の監修</h2><span id="progress"></span></div>
+      <div class="card filters">
+        <div id="types" role="group" aria-label="教材の種類"></div>
+        <div class="searchbar"><label>検索<input id="query" type="search" placeholder="英文、日本語、ミッションID" autocomplete="off"></label>
+          <label>確認状況<select id="filter"><option value="">すべて</option><option value="unchecked">未確認</option><option value="needs-fix">要修正</option><option value="checked">確認済み</option></select></label></div>
+      </div>
+      <div class="section-heading"><h3 id="list-title"></h3><small id="count"></small></div>
+      <div id="list" aria-labelledby="list-title"></div>
+      <button id="more" type="button" hidden>続きを表示</button>
+      <footer><a id="manage" href="./manage.html" hidden>開発者の管理画面</a><button id="leave" class="subtle">レビュー室を退出</button></footer>
+    </section>
+  </main>
+  <dialog id="compose"><form id="proposal-form">
+    <h2>教材について指摘</h2><p id="chosen"></p>
+    <label>指摘の分類<select name="category">
+      <option value="grammar">英文・文法</option><option value="translation">日本語訳</option><option value="pronunciation">発音</option>
+      <option value="education">教育効果</option><option value="usability">操作性</option><option value="other">その他</option>
+    </select></label>
+    <label>修正案<textarea name="proposal" rows="2" maxlength="1000" placeholder="任意"></textarea></label>
+    <label>気づいたこと<textarea name="note" rows="2" maxlength="1000" placeholder="任意"></textarea></label>
+    <div class="searchbar"><label>教材としての評価<select name="rating"><option value="0">評価しない</option><option value="1">1 · 改善が必要</option><option value="2">2</option><option value="3">3 · ふつう</option><option value="4">4</option><option value="5">5 · とてもよい</option></select></label>
+    <label>確認状況<select name="mark"><option value="needs-fix">要修正</option><option value="checked">確認済み</option><option value="unchecked">未確認</option></select></label></div>
+    <small>子どもの氏名、学校名、連絡先などは書かないでください。</small>
+    <p id="feedback-status" role="status"></p>
+    <div class="actions"><button type="button" id="cancel">戻る</button><button class="primary" id="send">開発者に提出</button></div>
+  </form></dialog>
+</body></html>

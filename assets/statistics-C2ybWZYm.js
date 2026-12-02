@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill-CSRv37U6.js";import{o as e,r as t}from"./statistics-panel-uQQDDEfl.js";var n=document.querySelector(`#numbers`),r=document.querySelector(`#reload`);async function i(){r.disabled=!0;try{n.innerHTML=t(await e())}catch{n.textContent=`集計を読み込めませんでした。接続を確認して、もう一度お試しください。`}finally{r.disabled=!1}}r.addEventListener(`click`,()=>void i()),i();
